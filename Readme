@@ -1,0 +1,20 @@
+# Ashbound
+
+Ashbound is a 3D low-poly sci-fi survival shooter made in Godot 4.7 
+
+You play as a runner scavenging ruined desert sectors after the power grid collapsed. Deflect enemy plasma back with your wrist shield, bounce across jump pads, bank sniper shots off gold plates, and clear each sector's boss and relays to unlock the next zone.
+
+## Controls
+
+- `W A S D` - Move
+- `Shift` - Sprint
+- `Space` - Jump
+- `C` - Dash
+- `Left Click` or `F` - Fire weapon
+- `Right Click` or `Q` - Kinetic Aegis shield (blocks and deflects plasma)
+- `Middle Click` or `Z` - Sniper scope
+- `1 - 4` - Switch weapons (Carbine, Scattergun, Arc Rail Sniper, Plasma RPG)
+- `R` - Reload
+- `E` - Talk to NPCs / repair relays
+- `P` - Pause menu & unlocked sector select
+
